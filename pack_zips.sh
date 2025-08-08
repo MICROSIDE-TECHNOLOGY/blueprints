@@ -23,3 +23,5 @@ pack Access_OpenWrt_Router_Remotely_Lua.zip         "Access OpenWrt Router Remot
 #pack Blynk.NCP_compatible_Boards_PlatformIO.zip     "Blynk.NCP compatible Boards/Firmware/PlatformIO"
 pack WioTerminal_Arduino.zip                        "WioTerminal Edgent/Firmware/Arduino"
 pack WioTerminal_PlatformIO.zip                     "WioTerminal Edgent/Firmware/PlatformIO"
+pack XIDE_IoT_Arduino.zip                           "Kit XIDE IoT/Firmware/Arduino"
+pack XIDE_IoT_PlatformIO.zip                        "Kit XIDE IoT/Firmware/PlatformIO"
